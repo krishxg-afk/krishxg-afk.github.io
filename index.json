@@ -70,7 +70,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/netease.js",
+      "download": "modules/sub.js",
       "trusted": false,
       "featured": true,
       "lastUpdated": "2026-11-08",
@@ -98,7 +98,7 @@
         "NO LOGIN",
         "NO ACCOUNT"
       ],
-      "download": "/classical.js",
+      "download": "modules/classical.js",
       "trusted": false,
       "featured": true,
       "lastUpdated": "2026-11-07",
@@ -125,7 +125,7 @@
         "NO LOGIN",
         "NO ACCOUNT"
       ],
-      "download": "/joox.js",
+      "download": "modules/main.js",
       "trusted": false,
       "featured": true,
       "lastUpdated": "2026-11-23",
@@ -154,7 +154,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/tlmc.js",
+      "download": "modules/tlmc.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -183,7 +183,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/hikarinoakari.js",
+      "download": "modules/hikarinoakari.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -210,7 +210,7 @@
         "NO LOGIN",
         "LOSSLESS"
       ],
-      "download": "/georgeblood.js",
+      "download": "modules/georgeblood.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -239,7 +239,7 @@
         "HIGH",
         "LOSSLESS"
       ],
-      "download": "/hifidelity.js",
+      "download": "modules/hifidelity.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -268,7 +268,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/national_jukebox.js",
+      "download": "modules/national_jukebox.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -295,7 +295,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/pianosociety.js",
+      "download": "modules/pianosociety.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -320,7 +320,7 @@
         "CLASSICAL",
         "NO LOGIN"
       ],
-      "download": "/imslp_audio.js",
+      "download": "modules/imslp_audio.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -349,7 +349,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/choral_public_domain.js",
+      "download": "modules/choral_public_domain.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -376,7 +376,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/gardner_museum.js",
+      "download": "modules/gardner_museum.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -403,7 +403,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/blocsonic.js",
+      "download": "modules/blocsonic.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -428,7 +428,7 @@
         "NETLABEL",
         "NO LOGIN"
       ],
-      "download": "/kahvi.js",
+      "download": "modules/kahvi.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -455,7 +455,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/ccmixter_flac.js",
+      "download": "modules/ccmixter_flac.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -482,7 +482,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/thinner_netlabel.js",
+      "download": "modules/thinner_netlabel.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -511,7 +511,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/bandcamp_free.js",
+      "download": "modules/bandcamp_free.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -541,7 +541,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/sittingonclouds.js",
+      "download": "modules/sittingonclouds.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -569,7 +569,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/galbadia_hotel.js",
+      "download": "modules/galbadia_hotel.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -599,7 +599,7 @@
         "HIGH",
         "LOSSLESS"
       ],
-      "download": "/vgmrips.js",
+      "download": "modules/vgmrips.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -629,7 +629,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/snesmusic.js",
+      "download": "modules/snesmusic.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -659,7 +659,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/project2612.js",
+      "download": "modules/project2612.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -689,7 +689,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/hvsc.js",
+      "download": "modules/hvsc.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
@@ -719,7 +719,7 @@
         "MP3",
         "HIGH"
       ],
-      "download": "/modarchive.js",
+      "download": "modules/modarchive.js",
       "trusted": false,
       "featured": false,
       "lastUpdated": "2026-11-09",
