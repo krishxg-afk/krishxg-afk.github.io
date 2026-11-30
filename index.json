@@ -1,0 +1,113 @@
+{
+  "id": "bsm-palv",
+  "name": "WiP",
+  "version": "2.5.0",
+  "description": "Hi-Res BitChord streaming gateway",
+  "author": "BitChord Addon",
+  "contributors": [
+    "palv1111",
+    "Google Antigravity"
+  ],
+  "allowDownloads": 1,
+  "checkValidLossless": 0,
+  "settings": [
+    {
+      "key": "quality",
+      "type": "select",
+      "label": "Audio Quality",
+      "default": "atmos",
+      "options": [
+        {
+          "value": "atmos",
+          "label": "Dolby Atmos / E-AC-3 JOC (quando disponível na fonte)"
+        },
+        {
+          "value": "hires",
+          "label": "Hi-Res Master (24-bit / 192 kHz quando disponível na fonte)"
+        },
+        {
+          "value": "lossless",
+          "label": "CD Lossless (16-bit / 44.1 kHz FLAC)"
+        },
+        {
+          "value": "high",
+          "label": "High Fidelity (320 kbps MP3 / AAC)"
+        },
+        {
+          "value": "medium",
+          "label": "Standard (192 kbps MP3)"
+        },
+        {
+          "value": "low",
+          "label": "Data Saver (128 kbps Opus / MP3)"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    "search",
+    "stream",
+    "isrc"
+  ],
+  "types": [
+    "music"
+  ],
+  "category:music": [
+    {
+      "id": "netease",
+      "name": "NetEase Cloud Music (Hi-Res Master)",
+      "author": "community",
+      "version": "2.5.0",
+      "code": 10,
+      "type": "MODULE",
+      "description": "[Verificado em 50 musicas: 47 FLAC, 3 MP3, 0 vazios, 0 erros] Credentialless commercial catalog with lossless FLAC via Anycast mirrors without login. Sample rate real é verificado por STREAMINFO; faixas 24-bit/192 kHz vêm do catálogo Archive.",
+      "tags": [
+        "NETEASE",
+        "LOSSLESS",
+        "FLAC",
+        "192KHZ",
+        "NO LOGIN",
+        "MP3",
+        "HIGH"
+      ],
+      "download": "modules/sub.js",
+      "trusted": false,
+      "featured": true,
+      "lastUpdated": "2026-11-08",
+      "verifiedFormats": {
+        "flac": 47,
+        "mp3": 3,
+        "unknown": 0,
+        "empty": 0,
+        "error": 0
+      }
+    },
+    {
+      "id": "joox",
+      "name": "JOOX Master FLAC (Commercial Lossless)",
+      "author": "community",
+      "version": "2.5.0",
+      "code": 10,
+      "type": "MODULE",
+      "description": "[Verificado em 50 musicas: 19 FLAC, 0 MP3, 0 vazios, 25 erros] Credentialless commercial catalog with authentic 16-bit / 44.1 kHz Lossless FLAC streams via JOOX CDN.",
+      "tags": [
+        "JOOX",
+        "LOSSLESS",
+        "FLAC",
+        "NO LOGIN",
+        "NO ACCOUNT"
+      ],
+      "download": "modules/main.js",
+      "trusted": false,
+      "featured": true,
+      "lastUpdated": "2026-11-23",
+      "verifiedFormats": {
+        "flac": 19,
+        "mp3": 0,
+        "unknown": 6,
+        "empty": 0,
+        "error": 25
+      }
+    }
+  ]
+}

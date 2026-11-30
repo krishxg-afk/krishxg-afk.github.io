@@ -1,0 +1,53 @@
+{
+  "id": "bitchord-gateway",
+  "name": "OCFlac Addoon",
+  "version": "2.5.0",
+  "description": "Hi-Res Bitchcord addon",
+  "author": "Community",
+  "contributors": [],
+  "allowDownloads": 1,
+  "checkValidLossless": 0,
+  "settings": [
+    {
+      "key": "quality",
+      "type": "select",
+      "label": "Audio Quality",
+      "default": "atmos",
+      "options": [
+        {
+          "value": "atmos",
+          "label": "Dolby Atmos / E-AC-3 JOC (quando disponível na fonte)"
+        },
+        {
+          "value": "hires",
+          "label": "Hi-Res Master (24-bit / 192 kHz quando disponível na fonte)"
+        },
+        {
+          "value": "lossless",
+          "label": "CD Lossless (16-bit / 44.1 kHz FLAC)"
+        },
+        {
+          "value": "high",
+          "label": "High Fidelity (320 kbps MP3 / AAC)"
+        },
+        {
+          "value": "medium",
+          "label": "Standard (192 kbps MP3)"
+        },
+        {
+          "value": "low",
+          "label": "Data Saver (128 kbps Opus / MP3)"
+        }
+      ]
+    }
+  ],
+  "resources": [
+    "search",
+    "stream",
+    "isrc"
+  ],
+  "types": [
+    "music"
+  ],
+  "discordUserId": "1444640692805701642"
+}
